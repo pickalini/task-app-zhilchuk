@@ -1,0 +1,217 @@
+#root {
+  display: flex;
+  justify-content: center;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 620px;
+  margin-top: 40px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+form button {
+  width: 90px;
+  border: none;
+  background: #4fd82a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+form button:hover {
+  opacity: 0.9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #dfe4ea;
+  padding: 30px;
+  margin-bottom: 10px;
+}
+
+.task-text {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+}
+
+.delete-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #333;
+  display: flex;
+  gap: 15px;
+}
+
+.trash-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 20px;
+  background: #dfe4ea;
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #777;
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    padding: 0 10px;
+  }
+
+  form button {
+    width: 70px;
+  }
+}
+
+/* Общий контейнер */
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header-logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.header-menu {
+  display: flex;
+  gap: 18px;
+}
+
+.header-menu a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #333;
+}
+
+.header-menu a:hover {
+  color: #007bff;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #43a047;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Карточка задачи */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+}
+
+/* Контент задачи */
+.task-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Текст задачи */
+.task-text {
+  font-size: 16px;
+}
+
+/* Статус */
+.task-status {
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.about-page {
+  padding: 10px;
+}
+
+.about-page h2 {
+  margin-bottom: 10px;
+}
+
+.about-page p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  opacity: 0.6;
+}
